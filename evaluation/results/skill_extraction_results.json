@@ -1,0 +1,5261 @@
+{
+  "datasets": {
+    "SkillSpan Test (Knowledge)": {
+      "num_documents": 65,
+      "total_gold_skills": 927,
+      "total_predicted_skills": 1370,
+      "exact": {
+        "micro": {
+          "precision": 0.1482,
+          "recall": 0.219,
+          "f1": 0.1768,
+          "tp": 203,
+          "fp": 1167,
+          "fn": 724
+        },
+        "macro": {
+          "precision": 0.138,
+          "recall": 0.1852,
+          "f1": 0.1483
+        }
+      },
+      "alias": {
+        "micro": {
+          "precision": 0.1504,
+          "recall": 0.2237,
+          "f1": 0.1798,
+          "tp": 206,
+          "fp": 1164,
+          "fn": 715
+        },
+        "macro": {
+          "precision": 0.1406,
+          "recall": 0.1895,
+          "f1": 0.1518
+        }
+      },
+      "semantic": {
+        "micro": {
+          "precision": 0.1715,
+          "recall": 0.2552,
+          "f1": 0.2052,
+          "tp": 235,
+          "fp": 1135,
+          "fn": 686
+        },
+        "macro": {
+          "precision": 0.1581,
+          "recall": 0.2144,
+          "f1": 0.1713
+        }
+      },
+      "noise_leakage": {
+        "strict_noise_fp_count": 173,
+        "total_semantic_fp_count": 1135,
+        "strict_noise_leakage_pct": 12.63,
+        "overall_false_discovery_pct": 82.85,
+        "noise_examples": [
+          {
+            "doc_id": "skillspan_test_doc_1",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_1",
+            "doc_type": "jd",
+            "leaked_token": "create"
+          },
+          {
+            "doc_id": "skillspan_test_doc_1",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_2",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_2",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_3",
+            "doc_type": "jd",
+            "leaked_token": "creating"
+          },
+          {
+            "doc_id": "skillspan_test_doc_3",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "skillspan_test_doc_3",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "skillspan_test_doc_4",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_4",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_8",
+            "doc_type": "jd",
+            "leaked_token": "create"
+          },
+          {
+            "doc_id": "skillspan_test_doc_8",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "skillspan_test_doc_8",
+            "doc_type": "jd",
+            "leaked_token": "software"
+          },
+          {
+            "doc_id": "skillspan_test_doc_8",
+            "doc_type": "jd",
+            "leaked_token": "writing"
+          },
+          {
+            "doc_id": "skillspan_test_doc_9",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_9",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "analyzing"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "creating"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "knowledge"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "skillspan_test_doc_11",
+            "doc_type": "jd",
+            "leaked_token": "maintain"
+          },
+          {
+            "doc_id": "skillspan_test_doc_12",
+            "doc_type": "jd",
+            "leaked_token": "create"
+          },
+          {
+            "doc_id": "skillspan_test_doc_12",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "skillspan_test_doc_12",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "skillspan_test_doc_13",
+            "doc_type": "jd",
+            "leaked_token": "contribute"
+          },
+          {
+            "doc_id": "skillspan_test_doc_13",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "skillspan_test_doc_13",
+            "doc_type": "jd",
+            "leaked_token": "learn"
+          },
+          {
+            "doc_id": "skillspan_test_doc_13",
+            "doc_type": "jd",
+            "leaked_token": "technologies"
+          },
+          {
+            "doc_id": "skillspan_test_doc_14",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_14",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_15",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_15",
+            "doc_type": "jd",
+            "leaked_token": "create"
+          },
+          {
+            "doc_id": "skillspan_test_doc_15",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "skillspan_test_doc_15",
+            "doc_type": "jd",
+            "leaked_token": "implementation"
+          },
+          {
+            "doc_id": "skillspan_test_doc_15",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_16",
+            "doc_type": "jd",
+            "leaked_token": "collaborate"
+          },
+          {
+            "doc_id": "skillspan_test_doc_16",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "skillspan_test_doc_16",
+            "doc_type": "jd",
+            "leaked_token": "implement"
+          },
+          {
+            "doc_id": "skillspan_test_doc_17",
+            "doc_type": "jd",
+            "leaked_token": "integrate"
+          },
+          {
+            "doc_id": "skillspan_test_doc_17",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "skillspan_test_doc_17",
+            "doc_type": "jd",
+            "leaked_token": "solve"
+          },
+          {
+            "doc_id": "skillspan_test_doc_17",
+            "doc_type": "jd",
+            "leaked_token": "take"
+          },
+          {
+            "doc_id": "skillspan_test_doc_17",
+            "doc_type": "jd",
+            "leaked_token": "write"
+          },
+          {
+            "doc_id": "skillspan_test_doc_20",
+            "doc_type": "jd",
+            "leaked_token": "implementation"
+          },
+          {
+            "doc_id": "skillspan_test_doc_21",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "skillspan_test_doc_21",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "skillspan_test_doc_21",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_21",
+            "doc_type": "jd",
+            "leaked_token": "writing"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "applications"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "creating"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "drive"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "manage"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "managing"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "skillspan_test_doc_23",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_23",
+            "doc_type": "jd",
+            "leaked_token": "collaborate"
+          },
+          {
+            "doc_id": "skillspan_test_doc_23",
+            "doc_type": "jd",
+            "leaked_token": "development"
+          },
+          {
+            "doc_id": "skillspan_test_doc_23",
+            "doc_type": "jd",
+            "leaked_token": "provide"
+          },
+          {
+            "doc_id": "skillspan_test_doc_24",
+            "doc_type": "jd",
+            "leaked_token": "attention"
+          },
+          {
+            "doc_id": "skillspan_test_doc_24",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "skillspan_test_doc_24",
+            "doc_type": "jd",
+            "leaked_token": "maintain"
+          },
+          {
+            "doc_id": "skillspan_test_doc_24",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "skillspan_test_doc_24",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_25",
+            "doc_type": "jd",
+            "leaked_token": "delivering"
+          },
+          {
+            "doc_id": "skillspan_test_doc_26",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "skillspan_test_doc_26",
+            "doc_type": "jd",
+            "leaked_token": "provide"
+          },
+          {
+            "doc_id": "skillspan_test_doc_27",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_27",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "contribute"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "delivery"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "manage"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "solve"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "take"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "tools"
+          }
+        ]
+      },
+      "timing_ms": {
+        "mean_ms": 2434.56,
+        "median_ms": 1109.8,
+        "p95_ms": 2438.23,
+        "min_ms": 99.59,
+        "max_ms": 88393.73,
+        "total_s": 158.25
+      }
+    },
+    "SkillSpan Test (All: Knowledge + Skill)": {
+      "num_documents": 65,
+      "total_gold_skills": 1998,
+      "total_predicted_skills": 1370,
+      "exact": {
+        "micro": {
+          "precision": 0.2007,
+          "recall": 0.1376,
+          "f1": 0.1633,
+          "tp": 275,
+          "fp": 1095,
+          "fn": 1723
+        },
+        "macro": {
+          "precision": 0.2041,
+          "recall": 0.1309,
+          "f1": 0.1518
+        }
+      },
+      "alias": {
+        "micro": {
+          "precision": 0.2029,
+          "recall": 0.1396,
+          "f1": 0.1654,
+          "tp": 278,
+          "fp": 1092,
+          "fn": 1714
+        },
+        "macro": {
+          "precision": 0.2067,
+          "recall": 0.1335,
+          "f1": 0.1545
+        }
+      },
+      "semantic": {
+        "micro": {
+          "precision": 0.2453,
+          "recall": 0.1687,
+          "f1": 0.1999,
+          "tp": 336,
+          "fp": 1034,
+          "fn": 1656
+        },
+        "macro": {
+          "precision": 0.2427,
+          "recall": 0.1596,
+          "f1": 0.1841
+        }
+      },
+      "noise_leakage": {
+        "strict_noise_fp_count": 168,
+        "total_semantic_fp_count": 1034,
+        "strict_noise_leakage_pct": 12.26,
+        "overall_false_discovery_pct": 75.47,
+        "noise_examples": [
+          {
+            "doc_id": "skillspan_test_doc_1",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_1",
+            "doc_type": "jd",
+            "leaked_token": "create"
+          },
+          {
+            "doc_id": "skillspan_test_doc_1",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_2",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_2",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_3",
+            "doc_type": "jd",
+            "leaked_token": "creating"
+          },
+          {
+            "doc_id": "skillspan_test_doc_3",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "skillspan_test_doc_3",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "skillspan_test_doc_4",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_4",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_8",
+            "doc_type": "jd",
+            "leaked_token": "create"
+          },
+          {
+            "doc_id": "skillspan_test_doc_8",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "skillspan_test_doc_8",
+            "doc_type": "jd",
+            "leaked_token": "software"
+          },
+          {
+            "doc_id": "skillspan_test_doc_8",
+            "doc_type": "jd",
+            "leaked_token": "writing"
+          },
+          {
+            "doc_id": "skillspan_test_doc_9",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_9",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "analyzing"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "creating"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "knowledge"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "skillspan_test_doc_10",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "skillspan_test_doc_11",
+            "doc_type": "jd",
+            "leaked_token": "maintain"
+          },
+          {
+            "doc_id": "skillspan_test_doc_12",
+            "doc_type": "jd",
+            "leaked_token": "create"
+          },
+          {
+            "doc_id": "skillspan_test_doc_12",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "skillspan_test_doc_12",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "skillspan_test_doc_13",
+            "doc_type": "jd",
+            "leaked_token": "contribute"
+          },
+          {
+            "doc_id": "skillspan_test_doc_13",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "skillspan_test_doc_13",
+            "doc_type": "jd",
+            "leaked_token": "learn"
+          },
+          {
+            "doc_id": "skillspan_test_doc_13",
+            "doc_type": "jd",
+            "leaked_token": "technologies"
+          },
+          {
+            "doc_id": "skillspan_test_doc_14",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_14",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_15",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_15",
+            "doc_type": "jd",
+            "leaked_token": "create"
+          },
+          {
+            "doc_id": "skillspan_test_doc_15",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "skillspan_test_doc_15",
+            "doc_type": "jd",
+            "leaked_token": "implementation"
+          },
+          {
+            "doc_id": "skillspan_test_doc_15",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_16",
+            "doc_type": "jd",
+            "leaked_token": "collaborate"
+          },
+          {
+            "doc_id": "skillspan_test_doc_16",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "skillspan_test_doc_16",
+            "doc_type": "jd",
+            "leaked_token": "implement"
+          },
+          {
+            "doc_id": "skillspan_test_doc_17",
+            "doc_type": "jd",
+            "leaked_token": "integrate"
+          },
+          {
+            "doc_id": "skillspan_test_doc_17",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "skillspan_test_doc_17",
+            "doc_type": "jd",
+            "leaked_token": "solve"
+          },
+          {
+            "doc_id": "skillspan_test_doc_17",
+            "doc_type": "jd",
+            "leaked_token": "take"
+          },
+          {
+            "doc_id": "skillspan_test_doc_17",
+            "doc_type": "jd",
+            "leaked_token": "write"
+          },
+          {
+            "doc_id": "skillspan_test_doc_20",
+            "doc_type": "jd",
+            "leaked_token": "implementation"
+          },
+          {
+            "doc_id": "skillspan_test_doc_21",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "skillspan_test_doc_21",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "skillspan_test_doc_21",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_21",
+            "doc_type": "jd",
+            "leaked_token": "writing"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "applications"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "creating"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "drive"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "manage"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "managing"
+          },
+          {
+            "doc_id": "skillspan_test_doc_22",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_23",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_23",
+            "doc_type": "jd",
+            "leaked_token": "collaborate"
+          },
+          {
+            "doc_id": "skillspan_test_doc_23",
+            "doc_type": "jd",
+            "leaked_token": "provide"
+          },
+          {
+            "doc_id": "skillspan_test_doc_24",
+            "doc_type": "jd",
+            "leaked_token": "attention"
+          },
+          {
+            "doc_id": "skillspan_test_doc_24",
+            "doc_type": "jd",
+            "leaked_token": "maintain"
+          },
+          {
+            "doc_id": "skillspan_test_doc_24",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "skillspan_test_doc_24",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_25",
+            "doc_type": "jd",
+            "leaked_token": "delivering"
+          },
+          {
+            "doc_id": "skillspan_test_doc_26",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "skillspan_test_doc_26",
+            "doc_type": "jd",
+            "leaked_token": "provide"
+          },
+          {
+            "doc_id": "skillspan_test_doc_27",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "skillspan_test_doc_27",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "contribute"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "delivery"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "manage"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "solve"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "take"
+          },
+          {
+            "doc_id": "skillspan_test_doc_29",
+            "doc_type": "jd",
+            "leaked_token": "tools"
+          },
+          {
+            "doc_id": "skillspan_test_doc_30",
+            "doc_type": "jd",
+            "leaked_token": "collaborate"
+          },
+          {
+            "doc_id": "skillspan_test_doc_30",
+            "doc_type": "jd",
+            "leaked_token": "drive"
+          },
+          {
+            "doc_id": "skillspan_test_doc_31",
+            "doc_type": "jd",
+            "leaked_token": "implement"
+          }
+        ]
+      },
+      "timing_ms": {
+        "mean_ms": 2434.56,
+        "median_ms": 1109.8,
+        "p95_ms": 2438.23,
+        "min_ms": 99.59,
+        "max_ms": 88393.73,
+        "total_s": 158.25
+      }
+    },
+    "Green Test (SKILL)": {
+      "num_documents": 335,
+      "total_gold_skills": 642,
+      "total_predicted_skills": 440,
+      "exact": {
+        "micro": {
+          "precision": 0.1909,
+          "recall": 0.1308,
+          "f1": 0.1553,
+          "tp": 84,
+          "fp": 356,
+          "fn": 558
+        },
+        "macro": {
+          "precision": 0.3405,
+          "recall": 0.3041,
+          "f1": 0.3125
+        }
+      },
+      "alias": {
+        "micro": {
+          "precision": 0.1909,
+          "recall": 0.1308,
+          "f1": 0.1553,
+          "tp": 84,
+          "fp": 356,
+          "fn": 558
+        },
+        "macro": {
+          "precision": 0.3405,
+          "recall": 0.3041,
+          "f1": 0.3125
+        }
+      },
+      "semantic": {
+        "micro": {
+          "precision": 0.225,
+          "recall": 0.1542,
+          "f1": 0.183,
+          "tp": 99,
+          "fp": 341,
+          "fn": 543
+        },
+        "macro": {
+          "precision": 0.3602,
+          "recall": 0.3219,
+          "f1": 0.3307
+        }
+      },
+      "noise_leakage": {
+        "strict_noise_fp_count": 65,
+        "total_semantic_fp_count": 341,
+        "strict_noise_leakage_pct": 14.77,
+        "overall_false_discovery_pct": 77.5,
+        "noise_examples": [
+          {
+            "doc_id": "green_test_sent_3",
+            "doc_type": "jd",
+            "leaked_token": "managing"
+          },
+          {
+            "doc_id": "green_test_sent_3",
+            "doc_type": "jd",
+            "leaked_token": "taking"
+          },
+          {
+            "doc_id": "green_test_sent_9",
+            "doc_type": "jd",
+            "leaked_token": "driving"
+          },
+          {
+            "doc_id": "green_test_sent_25",
+            "doc_type": "jd",
+            "leaked_token": "provide"
+          },
+          {
+            "doc_id": "green_test_sent_29",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "green_test_sent_30",
+            "doc_type": "jd",
+            "leaked_token": "drive"
+          },
+          {
+            "doc_id": "green_test_sent_31",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_31",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "green_test_sent_39",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "green_test_sent_40",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "green_test_sent_46",
+            "doc_type": "jd",
+            "leaked_token": "manage"
+          },
+          {
+            "doc_id": "green_test_sent_48",
+            "doc_type": "jd",
+            "leaked_token": "maintaining"
+          },
+          {
+            "doc_id": "green_test_sent_54",
+            "doc_type": "jd",
+            "leaked_token": "provide"
+          },
+          {
+            "doc_id": "green_test_sent_55",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_68",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_72",
+            "doc_type": "jd",
+            "leaked_token": "strong"
+          },
+          {
+            "doc_id": "green_test_sent_73",
+            "doc_type": "jd",
+            "leaked_token": "drive"
+          },
+          {
+            "doc_id": "green_test_sent_74",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "green_test_sent_87",
+            "doc_type": "jd",
+            "leaked_token": "creating"
+          },
+          {
+            "doc_id": "green_test_sent_87",
+            "doc_type": "jd",
+            "leaked_token": "maintaining"
+          },
+          {
+            "doc_id": "green_test_sent_90",
+            "doc_type": "jd",
+            "leaked_token": "create"
+          },
+          {
+            "doc_id": "green_test_sent_93",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "green_test_sent_97",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_126",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "green_test_sent_126",
+            "doc_type": "jd",
+            "leaked_token": "manage"
+          },
+          {
+            "doc_id": "green_test_sent_128",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "green_test_sent_130",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_144",
+            "doc_type": "jd",
+            "leaked_token": "managing"
+          },
+          {
+            "doc_id": "green_test_sent_152",
+            "doc_type": "jd",
+            "leaked_token": "manage"
+          },
+          {
+            "doc_id": "green_test_sent_155",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "green_test_sent_162",
+            "doc_type": "jd",
+            "leaked_token": "managing"
+          },
+          {
+            "doc_id": "green_test_sent_181",
+            "doc_type": "jd",
+            "leaked_token": "implement"
+          },
+          {
+            "doc_id": "green_test_sent_192",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "green_test_sent_201",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_201",
+            "doc_type": "jd",
+            "leaked_token": "manage"
+          },
+          {
+            "doc_id": "green_test_sent_204",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_219",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "green_test_sent_222",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_222",
+            "doc_type": "jd",
+            "leaked_token": "managing"
+          },
+          {
+            "doc_id": "green_test_sent_223",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "green_test_sent_224",
+            "doc_type": "jd",
+            "leaked_token": "managing"
+          },
+          {
+            "doc_id": "green_test_sent_232",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_245",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "green_test_sent_247",
+            "doc_type": "jd",
+            "leaked_token": "provide"
+          },
+          {
+            "doc_id": "green_test_sent_249",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "green_test_sent_251",
+            "doc_type": "jd",
+            "leaked_token": "validate"
+          },
+          {
+            "doc_id": "green_test_sent_260",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "green_test_sent_272",
+            "doc_type": "jd",
+            "leaked_token": "implement"
+          },
+          {
+            "doc_id": "green_test_sent_277",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_278",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "green_test_sent_279",
+            "doc_type": "jd",
+            "leaked_token": "maintaining"
+          },
+          {
+            "doc_id": "green_test_sent_279",
+            "doc_type": "jd",
+            "leaked_token": "taking"
+          },
+          {
+            "doc_id": "green_test_sent_282",
+            "doc_type": "jd",
+            "leaked_token": "driving"
+          },
+          {
+            "doc_id": "green_test_sent_286",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_287",
+            "doc_type": "jd",
+            "leaked_token": "delivering"
+          },
+          {
+            "doc_id": "green_test_sent_289",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "green_test_sent_292",
+            "doc_type": "jd",
+            "leaked_token": "delivering"
+          },
+          {
+            "doc_id": "green_test_sent_298",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_302",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "green_test_sent_306",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "green_test_sent_309",
+            "doc_type": "jd",
+            "leaked_token": "manage"
+          },
+          {
+            "doc_id": "green_test_sent_312",
+            "doc_type": "jd",
+            "leaked_token": "software"
+          },
+          {
+            "doc_id": "green_test_sent_315",
+            "doc_type": "jd",
+            "leaked_token": "attention"
+          },
+          {
+            "doc_id": "green_test_sent_322",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "green_test_sent_332",
+            "doc_type": "jd",
+            "leaked_token": "attention"
+          }
+        ]
+      },
+      "timing_ms": {
+        "mean_ms": 50.81,
+        "median_ms": 45.68,
+        "p95_ms": 84.68,
+        "min_ms": 35.94,
+        "max_ms": 163.75,
+        "total_s": 17.02
+      }
+    },
+    "Project Manual Gold (All)": {
+      "num_documents": 13,
+      "total_gold_skills": 324,
+      "total_predicted_skills": 522,
+      "exact": {
+        "micro": {
+          "precision": 0.3697,
+          "recall": 0.5957,
+          "f1": 0.4563,
+          "tp": 193,
+          "fp": 329,
+          "fn": 131
+        },
+        "macro": {
+          "precision": 0.3556,
+          "recall": 0.5427,
+          "f1": 0.4161
+        }
+      },
+      "alias": {
+        "micro": {
+          "precision": 0.3954,
+          "recall": 0.6358,
+          "f1": 0.4876,
+          "tp": 206,
+          "fp": 315,
+          "fn": 118
+        },
+        "macro": {
+          "precision": 0.3828,
+          "recall": 0.5951,
+          "f1": 0.449
+        }
+      },
+      "semantic": {
+        "micro": {
+          "precision": 0.4088,
+          "recall": 0.6574,
+          "f1": 0.5041,
+          "tp": 213,
+          "fp": 308,
+          "fn": 111
+        },
+        "macro": {
+          "precision": 0.396,
+          "recall": 0.6141,
+          "f1": 0.4642
+        }
+      },
+      "noise_leakage": {
+        "strict_noise_fp_count": 61,
+        "total_semantic_fp_count": 308,
+        "strict_noise_leakage_pct": 11.69,
+        "overall_false_discovery_pct": 59.0,
+        "noise_examples": [
+          {
+            "doc_id": "resume_36_standard",
+            "doc_type": "resume",
+            "leaked_token": "managing"
+          },
+          {
+            "doc_id": "resume_36_standard",
+            "doc_type": "resume",
+            "leaked_token": "teams"
+          },
+          {
+            "doc_id": "resume_26_jake_ryan",
+            "doc_type": "resume",
+            "leaked_token": "analyze"
+          },
+          {
+            "doc_id": "resume_26_jake_ryan",
+            "doc_type": "resume",
+            "leaked_token": "maintain"
+          },
+          {
+            "doc_id": "resume_main_john_swe",
+            "doc_type": "resume",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "resume_main_john_swe",
+            "doc_type": "resume",
+            "leaked_token": "delivering"
+          },
+          {
+            "doc_id": "resume_main_john_swe",
+            "doc_type": "resume",
+            "leaked_token": "process"
+          },
+          {
+            "doc_id": "resume_verify_alex_fintech",
+            "doc_type": "resume",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "accelerate"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "analyze"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "attention"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "contribute"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "development"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "implement"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "implementation"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "integrate"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "learn"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "policies"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "proactive"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "provides"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "take"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "typefull"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "validating"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "write"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "maintain"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "take"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "teams"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "validating"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "create"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "drive"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "integrating"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "collaborate"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "drive"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "manage"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "managing"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "provide"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "technology"
+          },
+          {
+            "doc_id": "jd_38_ubs",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "jd_38_ubs",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "jd_38_ubs",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "jd_38_ubs",
+            "doc_type": "jd",
+            "leaked_token": "validating"
+          },
+          {
+            "doc_id": "jd_33_lemon.io",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "jd_32_telus_digital",
+            "doc_type": "jd",
+            "leaked_token": "analyze"
+          },
+          {
+            "doc_id": "jd_32_telus_digital",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "jd_32_telus_digital",
+            "doc_type": "jd",
+            "leaked_token": "telus"
+          }
+        ]
+      },
+      "timing_ms": {
+        "mean_ms": 898.25,
+        "median_ms": 607.4,
+        "p95_ms": 2252.63,
+        "min_ms": 40.23,
+        "max_ms": 3546.9,
+        "total_s": 11.68
+      }
+    }
+  },
+  "ablation": {
+    "SkillSpan Test (Knowledge)": {
+      "A: Dict + Regex Only": {
+        "num_documents": 65,
+        "total_gold_skills": 927,
+        "total_predicted_skills": 679,
+        "exact": {
+          "micro": {
+            "precision": 0.3049,
+            "recall": 0.2233,
+            "f1": 0.2578,
+            "tp": 207,
+            "fp": 472,
+            "fn": 720
+          },
+          "macro": {
+            "precision": 0.2565,
+            "recall": 0.1936,
+            "f1": 0.2108
+          }
+        },
+        "alias": {
+          "micro": {
+            "precision": 0.3102,
+            "recall": 0.228,
+            "f1": 0.2628,
+            "tp": 210,
+            "fp": 467,
+            "fn": 711
+          },
+          "macro": {
+            "precision": 0.2607,
+            "recall": 0.1977,
+            "f1": 0.2149
+          }
+        },
+        "semantic": {
+          "micro": {
+            "precision": 0.3471,
+            "recall": 0.2552,
+            "f1": 0.2941,
+            "tp": 235,
+            "fp": 442,
+            "fn": 686
+          },
+          "macro": {
+            "precision": 0.2939,
+            "recall": 0.219,
+            "f1": 0.2389
+          }
+        },
+        "noise_leakage": {
+          "strict_noise_fp_count": 2,
+          "total_semantic_fp_count": 442,
+          "strict_noise_leakage_pct": 0.29,
+          "overall_false_discovery_pct": 65.1,
+          "noise_examples": [
+            {
+              "doc_id": "skillspan_test_doc_13",
+              "doc_type": "jd",
+              "leaked_token": "technologies"
+            },
+            {
+              "doc_id": "skillspan_test_doc_51",
+              "doc_type": "jd",
+              "leaked_token": "job"
+            }
+          ]
+        },
+        "timing_ms": {
+          "mean_ms": 17.5,
+          "median_ms": 15.99,
+          "p95_ms": 35.96,
+          "min_ms": 2.3,
+          "max_ms": 44.99,
+          "total_s": 1.14
+        }
+      },
+      "B: JobBERT Only": {
+        "num_documents": 65,
+        "total_gold_skills": 927,
+        "total_predicted_skills": 1882,
+        "exact": {
+          "micro": {
+            "precision": 0.008,
+            "recall": 0.0162,
+            "f1": 0.0107,
+            "tp": 15,
+            "fp": 1867,
+            "fn": 912
+          },
+          "macro": {
+            "precision": 0.0085,
+            "recall": 0.018,
+            "f1": 0.0098
+          }
+        },
+        "alias": {
+          "micro": {
+            "precision": 0.008,
+            "recall": 0.0163,
+            "f1": 0.0107,
+            "tp": 15,
+            "fp": 1867,
+            "fn": 906
+          },
+          "macro": {
+            "precision": 0.0085,
+            "recall": 0.0181,
+            "f1": 0.0099
+          }
+        },
+        "semantic": {
+          "micro": {
+            "precision": 0.0181,
+            "recall": 0.0369,
+            "f1": 0.0243,
+            "tp": 34,
+            "fp": 1848,
+            "fn": 887
+          },
+          "macro": {
+            "precision": 0.016,
+            "recall": 0.0386,
+            "f1": 0.02
+          }
+        },
+        "noise_leakage": {
+          "strict_noise_fp_count": 315,
+          "total_semantic_fp_count": 1848,
+          "strict_noise_leakage_pct": 16.74,
+          "overall_false_discovery_pct": 98.19,
+          "noise_examples": [
+            {
+              "doc_id": "skillspan_test_doc_1",
+              "doc_type": "jd",
+              "leaked_token": "build"
+            },
+            {
+              "doc_id": "skillspan_test_doc_1",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_1",
+              "doc_type": "jd",
+              "leaked_token": "clients"
+            },
+            {
+              "doc_id": "skillspan_test_doc_1",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "skillspan_test_doc_1",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_1",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "skillspan_test_doc_2",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_2",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_2",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "skillspan_test_doc_3",
+              "doc_type": "jd",
+              "leaked_token": "-"
+            },
+            {
+              "doc_id": "skillspan_test_doc_3",
+              "doc_type": "jd",
+              "leaked_token": "creating"
+            },
+            {
+              "doc_id": "skillspan_test_doc_3",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "skillspan_test_doc_3",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "skillspan_test_doc_4",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_4",
+              "doc_type": "jd",
+              "leaked_token": "deliver"
+            },
+            {
+              "doc_id": "skillspan_test_doc_4",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_4",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "skillspan_test_doc_5",
+              "doc_type": "jd",
+              "leaked_token": "solve"
+            },
+            {
+              "doc_id": "skillspan_test_doc_5",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "skillspan_test_doc_5",
+              "doc_type": "jd",
+              "leaked_token": "working"
+            },
+            {
+              "doc_id": "skillspan_test_doc_6",
+              "doc_type": "jd",
+              "leaked_token": "provide"
+            },
+            {
+              "doc_id": "skillspan_test_doc_6",
+              "doc_type": "jd",
+              "leaked_token": "solutions"
+            },
+            {
+              "doc_id": "skillspan_test_doc_8",
+              "doc_type": "jd",
+              "leaked_token": "build"
+            },
+            {
+              "doc_id": "skillspan_test_doc_8",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "skillspan_test_doc_8",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "skillspan_test_doc_8",
+              "doc_type": "jd",
+              "leaked_token": "software"
+            },
+            {
+              "doc_id": "skillspan_test_doc_8",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "skillspan_test_doc_8",
+              "doc_type": "jd",
+              "leaked_token": "writing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_9",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_9",
+              "doc_type": "jd",
+              "leaked_token": "deliver"
+            },
+            {
+              "doc_id": "skillspan_test_doc_9",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "skillspan_test_doc_9",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "-"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "analyzing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "creating"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "knowledge"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "team"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "skillspan_test_doc_11",
+              "doc_type": "jd",
+              "leaked_token": "-"
+            },
+            {
+              "doc_id": "skillspan_test_doc_11",
+              "doc_type": "jd",
+              "leaked_token": "good"
+            },
+            {
+              "doc_id": "skillspan_test_doc_11",
+              "doc_type": "jd",
+              "leaked_token": "learn"
+            },
+            {
+              "doc_id": "skillspan_test_doc_11",
+              "doc_type": "jd",
+              "leaked_token": "maintain"
+            },
+            {
+              "doc_id": "skillspan_test_doc_12",
+              "doc_type": "jd",
+              "leaked_token": "build"
+            },
+            {
+              "doc_id": "skillspan_test_doc_12",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "skillspan_test_doc_12",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "skillspan_test_doc_12",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "skillspan_test_doc_12",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "skillspan_test_doc_13",
+              "doc_type": "jd",
+              "leaked_token": "contribute"
+            },
+            {
+              "doc_id": "skillspan_test_doc_13",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "skillspan_test_doc_13",
+              "doc_type": "jd",
+              "leaked_token": "learn"
+            },
+            {
+              "doc_id": "skillspan_test_doc_13",
+              "doc_type": "jd",
+              "leaked_token": "team"
+            },
+            {
+              "doc_id": "skillspan_test_doc_14",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_14",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_14",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "designing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "implementation"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "requirements"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "skillspan_test_doc_16",
+              "doc_type": "jd",
+              "leaked_token": "collaborate"
+            },
+            {
+              "doc_id": "skillspan_test_doc_16",
+              "doc_type": "jd",
+              "leaked_token": "contributing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_16",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "skillspan_test_doc_16",
+              "doc_type": "jd",
+              "leaked_token": "developing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_16",
+              "doc_type": "jd",
+              "leaked_token": "implement"
+            },
+            {
+              "doc_id": "skillspan_test_doc_16",
+              "doc_type": "jd",
+              "leaked_token": "implementing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_16",
+              "doc_type": "jd",
+              "leaked_token": "mobile"
+            },
+            {
+              "doc_id": "skillspan_test_doc_16",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "build"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "deliver"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "designing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "developing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "integrate"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "learning"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            }
+          ]
+        },
+        "timing_ms": {
+          "mean_ms": 1447.16,
+          "median_ms": 1352.75,
+          "p95_ms": 3060.58,
+          "min_ms": 179.19,
+          "max_ms": 3642.61,
+          "total_s": 94.07
+        }
+      },
+      "C: Complete Pipeline": {
+        "num_documents": 65,
+        "total_gold_skills": 927,
+        "total_predicted_skills": 1370,
+        "exact": {
+          "micro": {
+            "precision": 0.1482,
+            "recall": 0.219,
+            "f1": 0.1768,
+            "tp": 203,
+            "fp": 1167,
+            "fn": 724
+          },
+          "macro": {
+            "precision": 0.138,
+            "recall": 0.1852,
+            "f1": 0.1483
+          }
+        },
+        "alias": {
+          "micro": {
+            "precision": 0.1504,
+            "recall": 0.2237,
+            "f1": 0.1798,
+            "tp": 206,
+            "fp": 1164,
+            "fn": 715
+          },
+          "macro": {
+            "precision": 0.1406,
+            "recall": 0.1895,
+            "f1": 0.1518
+          }
+        },
+        "semantic": {
+          "micro": {
+            "precision": 0.1715,
+            "recall": 0.2552,
+            "f1": 0.2052,
+            "tp": 235,
+            "fp": 1135,
+            "fn": 686
+          },
+          "macro": {
+            "precision": 0.1581,
+            "recall": 0.2144,
+            "f1": 0.1713
+          }
+        },
+        "noise_leakage": {
+          "strict_noise_fp_count": 173,
+          "total_semantic_fp_count": 1135,
+          "strict_noise_leakage_pct": 12.63,
+          "overall_false_discovery_pct": 82.85,
+          "noise_examples": [
+            {
+              "doc_id": "skillspan_test_doc_1",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_1",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "skillspan_test_doc_1",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_2",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_2",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_3",
+              "doc_type": "jd",
+              "leaked_token": "creating"
+            },
+            {
+              "doc_id": "skillspan_test_doc_3",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "skillspan_test_doc_3",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "skillspan_test_doc_4",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_4",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_8",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "skillspan_test_doc_8",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "skillspan_test_doc_8",
+              "doc_type": "jd",
+              "leaked_token": "software"
+            },
+            {
+              "doc_id": "skillspan_test_doc_8",
+              "doc_type": "jd",
+              "leaked_token": "writing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_9",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_9",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "analyzing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "creating"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "knowledge"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "skillspan_test_doc_10",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "skillspan_test_doc_11",
+              "doc_type": "jd",
+              "leaked_token": "maintain"
+            },
+            {
+              "doc_id": "skillspan_test_doc_12",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "skillspan_test_doc_12",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "skillspan_test_doc_12",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "skillspan_test_doc_13",
+              "doc_type": "jd",
+              "leaked_token": "contribute"
+            },
+            {
+              "doc_id": "skillspan_test_doc_13",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "skillspan_test_doc_13",
+              "doc_type": "jd",
+              "leaked_token": "learn"
+            },
+            {
+              "doc_id": "skillspan_test_doc_13",
+              "doc_type": "jd",
+              "leaked_token": "technologies"
+            },
+            {
+              "doc_id": "skillspan_test_doc_14",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_14",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "implementation"
+            },
+            {
+              "doc_id": "skillspan_test_doc_15",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_16",
+              "doc_type": "jd",
+              "leaked_token": "collaborate"
+            },
+            {
+              "doc_id": "skillspan_test_doc_16",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "skillspan_test_doc_16",
+              "doc_type": "jd",
+              "leaked_token": "implement"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "integrate"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "solve"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "take"
+            },
+            {
+              "doc_id": "skillspan_test_doc_17",
+              "doc_type": "jd",
+              "leaked_token": "write"
+            },
+            {
+              "doc_id": "skillspan_test_doc_20",
+              "doc_type": "jd",
+              "leaked_token": "implementation"
+            },
+            {
+              "doc_id": "skillspan_test_doc_21",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "skillspan_test_doc_21",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "skillspan_test_doc_21",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_21",
+              "doc_type": "jd",
+              "leaked_token": "writing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_22",
+              "doc_type": "jd",
+              "leaked_token": "applications"
+            },
+            {
+              "doc_id": "skillspan_test_doc_22",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_22",
+              "doc_type": "jd",
+              "leaked_token": "creating"
+            },
+            {
+              "doc_id": "skillspan_test_doc_22",
+              "doc_type": "jd",
+              "leaked_token": "drive"
+            },
+            {
+              "doc_id": "skillspan_test_doc_22",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "skillspan_test_doc_22",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "skillspan_test_doc_22",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_22",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "skillspan_test_doc_23",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_23",
+              "doc_type": "jd",
+              "leaked_token": "collaborate"
+            },
+            {
+              "doc_id": "skillspan_test_doc_23",
+              "doc_type": "jd",
+              "leaked_token": "development"
+            },
+            {
+              "doc_id": "skillspan_test_doc_23",
+              "doc_type": "jd",
+              "leaked_token": "provide"
+            },
+            {
+              "doc_id": "skillspan_test_doc_24",
+              "doc_type": "jd",
+              "leaked_token": "attention"
+            },
+            {
+              "doc_id": "skillspan_test_doc_24",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "skillspan_test_doc_24",
+              "doc_type": "jd",
+              "leaked_token": "maintain"
+            },
+            {
+              "doc_id": "skillspan_test_doc_24",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "skillspan_test_doc_24",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_25",
+              "doc_type": "jd",
+              "leaked_token": "delivering"
+            },
+            {
+              "doc_id": "skillspan_test_doc_26",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "skillspan_test_doc_26",
+              "doc_type": "jd",
+              "leaked_token": "provide"
+            },
+            {
+              "doc_id": "skillspan_test_doc_27",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "skillspan_test_doc_27",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "skillspan_test_doc_29",
+              "doc_type": "jd",
+              "leaked_token": "contribute"
+            },
+            {
+              "doc_id": "skillspan_test_doc_29",
+              "doc_type": "jd",
+              "leaked_token": "delivery"
+            },
+            {
+              "doc_id": "skillspan_test_doc_29",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "skillspan_test_doc_29",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "skillspan_test_doc_29",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "skillspan_test_doc_29",
+              "doc_type": "jd",
+              "leaked_token": "solve"
+            },
+            {
+              "doc_id": "skillspan_test_doc_29",
+              "doc_type": "jd",
+              "leaked_token": "take"
+            },
+            {
+              "doc_id": "skillspan_test_doc_29",
+              "doc_type": "jd",
+              "leaked_token": "tools"
+            }
+          ]
+        },
+        "timing_ms": {
+          "mean_ms": 2434.56,
+          "median_ms": 1109.8,
+          "p95_ms": 2438.23,
+          "min_ms": 99.59,
+          "max_ms": 88393.73,
+          "total_s": 158.25
+        }
+      }
+    },
+    "Green Test (SKILL)": {
+      "A: Dict + Regex Only": {
+        "num_documents": 335,
+        "total_gold_skills": 642,
+        "total_predicted_skills": 161,
+        "exact": {
+          "micro": {
+            "precision": 0.2671,
+            "recall": 0.067,
+            "f1": 0.1071,
+            "tp": 43,
+            "fp": 118,
+            "fn": 599
+          },
+          "macro": {
+            "precision": 0.3194,
+            "recall": 0.2749,
+            "f1": 0.2853
+          }
+        },
+        "alias": {
+          "micro": {
+            "precision": 0.2671,
+            "recall": 0.067,
+            "f1": 0.1071,
+            "tp": 43,
+            "fp": 118,
+            "fn": 599
+          },
+          "macro": {
+            "precision": 0.3194,
+            "recall": 0.2749,
+            "f1": 0.2853
+          }
+        },
+        "semantic": {
+          "micro": {
+            "precision": 0.323,
+            "recall": 0.081,
+            "f1": 0.1295,
+            "tp": 52,
+            "fp": 109,
+            "fn": 590
+          },
+          "macro": {
+            "precision": 0.3398,
+            "recall": 0.2882,
+            "f1": 0.3003
+          }
+        },
+        "noise_leakage": {
+          "strict_noise_fp_count": 0,
+          "total_semantic_fp_count": 109,
+          "strict_noise_leakage_pct": 0.0,
+          "overall_false_discovery_pct": 67.7,
+          "noise_examples": []
+        },
+        "timing_ms": {
+          "mean_ms": 1.14,
+          "median_ms": 1.0,
+          "p95_ms": 2.24,
+          "min_ms": 0.41,
+          "max_ms": 5.97,
+          "total_s": 0.38
+        }
+      },
+      "B: JobBERT Only": {
+        "num_documents": 335,
+        "total_gold_skills": 642,
+        "total_predicted_skills": 543,
+        "exact": {
+          "micro": {
+            "precision": 0.0866,
+            "recall": 0.0732,
+            "f1": 0.0793,
+            "tp": 47,
+            "fp": 496,
+            "fn": 595
+          },
+          "macro": {
+            "precision": 0.3493,
+            "recall": 0.3494,
+            "f1": 0.3469
+          }
+        },
+        "alias": {
+          "micro": {
+            "precision": 0.0866,
+            "recall": 0.0732,
+            "f1": 0.0793,
+            "tp": 47,
+            "fp": 496,
+            "fn": 595
+          },
+          "macro": {
+            "precision": 0.3493,
+            "recall": 0.3494,
+            "f1": 0.3469
+          }
+        },
+        "semantic": {
+          "micro": {
+            "precision": 0.2615,
+            "recall": 0.2212,
+            "f1": 0.2397,
+            "tp": 142,
+            "fp": 401,
+            "fn": 500
+          },
+          "macro": {
+            "precision": 0.4158,
+            "recall": 0.4465,
+            "f1": 0.42
+          }
+        },
+        "noise_leakage": {
+          "strict_noise_fp_count": 96,
+          "total_semantic_fp_count": 401,
+          "strict_noise_leakage_pct": 17.68,
+          "overall_false_discovery_pct": 73.85,
+          "noise_examples": [
+            {
+              "doc_id": "green_test_sent_2",
+              "doc_type": "jd",
+              "leaked_token": "projects"
+            },
+            {
+              "doc_id": "green_test_sent_2",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "green_test_sent_3",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "green_test_sent_3",
+              "doc_type": "jd",
+              "leaked_token": "taking"
+            },
+            {
+              "doc_id": "green_test_sent_4",
+              "doc_type": "jd",
+              "leaked_token": "developing"
+            },
+            {
+              "doc_id": "green_test_sent_5",
+              "doc_type": "jd",
+              "leaked_token": "team"
+            },
+            {
+              "doc_id": "green_test_sent_8",
+              "doc_type": "jd",
+              "leaked_token": "working"
+            },
+            {
+              "doc_id": "green_test_sent_9",
+              "doc_type": "jd",
+              "leaked_token": "driving"
+            },
+            {
+              "doc_id": "green_test_sent_25",
+              "doc_type": "jd",
+              "leaked_token": "provide"
+            },
+            {
+              "doc_id": "green_test_sent_29",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "green_test_sent_29",
+              "doc_type": "jd",
+              "leaked_token": "team"
+            },
+            {
+              "doc_id": "green_test_sent_30",
+              "doc_type": "jd",
+              "leaked_token": "drive"
+            },
+            {
+              "doc_id": "green_test_sent_31",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_31",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "green_test_sent_37",
+              "doc_type": "jd",
+              "leaked_token": "developing"
+            },
+            {
+              "doc_id": "green_test_sent_39",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "green_test_sent_40",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "green_test_sent_44",
+              "doc_type": "jd",
+              "leaked_token": "working"
+            },
+            {
+              "doc_id": "green_test_sent_46",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "green_test_sent_48",
+              "doc_type": "jd",
+              "leaked_token": "maintaining"
+            },
+            {
+              "doc_id": "green_test_sent_54",
+              "doc_type": "jd",
+              "leaked_token": "provide"
+            },
+            {
+              "doc_id": "green_test_sent_55",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_68",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_72",
+              "doc_type": "jd",
+              "leaked_token": "strong"
+            },
+            {
+              "doc_id": "green_test_sent_73",
+              "doc_type": "jd",
+              "leaked_token": "drive"
+            },
+            {
+              "doc_id": "green_test_sent_74",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "green_test_sent_87",
+              "doc_type": "jd",
+              "leaked_token": "creating"
+            },
+            {
+              "doc_id": "green_test_sent_87",
+              "doc_type": "jd",
+              "leaked_token": "maintaining"
+            },
+            {
+              "doc_id": "green_test_sent_90",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "green_test_sent_93",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "green_test_sent_97",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_117",
+              "doc_type": "jd",
+              "leaked_token": "team"
+            },
+            {
+              "doc_id": "green_test_sent_126",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "green_test_sent_126",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "green_test_sent_128",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "green_test_sent_130",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_144",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "green_test_sent_152",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "green_test_sent_152",
+              "doc_type": "jd",
+              "leaked_token": "working"
+            },
+            {
+              "doc_id": "green_test_sent_155",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "green_test_sent_162",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "green_test_sent_162",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "green_test_sent_163",
+              "doc_type": "jd",
+              "leaked_token": "developing"
+            },
+            {
+              "doc_id": "green_test_sent_170",
+              "doc_type": "jd",
+              "leaked_token": "knowledge"
+            },
+            {
+              "doc_id": "green_test_sent_181",
+              "doc_type": "jd",
+              "leaked_token": "implement"
+            },
+            {
+              "doc_id": "green_test_sent_192",
+              "doc_type": "jd",
+              "leaked_token": "deliver"
+            },
+            {
+              "doc_id": "green_test_sent_192",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "green_test_sent_192",
+              "doc_type": "jd",
+              "leaked_token": "team"
+            },
+            {
+              "doc_id": "green_test_sent_192",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "green_test_sent_201",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_201",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "green_test_sent_204",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_207",
+              "doc_type": "jd",
+              "leaked_token": "build"
+            },
+            {
+              "doc_id": "green_test_sent_209",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "green_test_sent_213",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "green_test_sent_217",
+              "doc_type": "jd",
+              "leaked_token": "team"
+            },
+            {
+              "doc_id": "green_test_sent_219",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "green_test_sent_222",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_222",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "green_test_sent_223",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "green_test_sent_224",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "green_test_sent_232",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_234",
+              "doc_type": "jd",
+              "leaked_token": "working"
+            },
+            {
+              "doc_id": "green_test_sent_244",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "green_test_sent_245",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "green_test_sent_247",
+              "doc_type": "jd",
+              "leaked_token": "provide"
+            },
+            {
+              "doc_id": "green_test_sent_249",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "green_test_sent_251",
+              "doc_type": "jd",
+              "leaked_token": "validate"
+            },
+            {
+              "doc_id": "green_test_sent_260",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "green_test_sent_266",
+              "doc_type": "jd",
+              "leaked_token": "working"
+            },
+            {
+              "doc_id": "green_test_sent_272",
+              "doc_type": "jd",
+              "leaked_token": "implement"
+            },
+            {
+              "doc_id": "green_test_sent_277",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_278",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "green_test_sent_279",
+              "doc_type": "jd",
+              "leaked_token": "maintaining"
+            },
+            {
+              "doc_id": "green_test_sent_279",
+              "doc_type": "jd",
+              "leaked_token": "taking"
+            },
+            {
+              "doc_id": "green_test_sent_279",
+              "doc_type": "jd",
+              "leaked_token": "working"
+            },
+            {
+              "doc_id": "green_test_sent_282",
+              "doc_type": "jd",
+              "leaked_token": "driving"
+            },
+            {
+              "doc_id": "green_test_sent_286",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_287",
+              "doc_type": "jd",
+              "leaked_token": "delivering"
+            },
+            {
+              "doc_id": "green_test_sent_289",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            }
+          ]
+        },
+        "timing_ms": {
+          "mean_ms": 62.55,
+          "median_ms": 56.87,
+          "p95_ms": 98.6,
+          "min_ms": 39.34,
+          "max_ms": 234.05,
+          "total_s": 20.96
+        }
+      },
+      "C: Complete Pipeline": {
+        "num_documents": 335,
+        "total_gold_skills": 642,
+        "total_predicted_skills": 440,
+        "exact": {
+          "micro": {
+            "precision": 0.1909,
+            "recall": 0.1308,
+            "f1": 0.1553,
+            "tp": 84,
+            "fp": 356,
+            "fn": 558
+          },
+          "macro": {
+            "precision": 0.3405,
+            "recall": 0.3041,
+            "f1": 0.3125
+          }
+        },
+        "alias": {
+          "micro": {
+            "precision": 0.1909,
+            "recall": 0.1308,
+            "f1": 0.1553,
+            "tp": 84,
+            "fp": 356,
+            "fn": 558
+          },
+          "macro": {
+            "precision": 0.3405,
+            "recall": 0.3041,
+            "f1": 0.3125
+          }
+        },
+        "semantic": {
+          "micro": {
+            "precision": 0.225,
+            "recall": 0.1542,
+            "f1": 0.183,
+            "tp": 99,
+            "fp": 341,
+            "fn": 543
+          },
+          "macro": {
+            "precision": 0.3602,
+            "recall": 0.3219,
+            "f1": 0.3307
+          }
+        },
+        "noise_leakage": {
+          "strict_noise_fp_count": 65,
+          "total_semantic_fp_count": 341,
+          "strict_noise_leakage_pct": 14.77,
+          "overall_false_discovery_pct": 77.5,
+          "noise_examples": [
+            {
+              "doc_id": "green_test_sent_3",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "green_test_sent_3",
+              "doc_type": "jd",
+              "leaked_token": "taking"
+            },
+            {
+              "doc_id": "green_test_sent_9",
+              "doc_type": "jd",
+              "leaked_token": "driving"
+            },
+            {
+              "doc_id": "green_test_sent_25",
+              "doc_type": "jd",
+              "leaked_token": "provide"
+            },
+            {
+              "doc_id": "green_test_sent_29",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "green_test_sent_30",
+              "doc_type": "jd",
+              "leaked_token": "drive"
+            },
+            {
+              "doc_id": "green_test_sent_31",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_31",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "green_test_sent_39",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "green_test_sent_40",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "green_test_sent_46",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "green_test_sent_48",
+              "doc_type": "jd",
+              "leaked_token": "maintaining"
+            },
+            {
+              "doc_id": "green_test_sent_54",
+              "doc_type": "jd",
+              "leaked_token": "provide"
+            },
+            {
+              "doc_id": "green_test_sent_55",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_68",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_72",
+              "doc_type": "jd",
+              "leaked_token": "strong"
+            },
+            {
+              "doc_id": "green_test_sent_73",
+              "doc_type": "jd",
+              "leaked_token": "drive"
+            },
+            {
+              "doc_id": "green_test_sent_74",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "green_test_sent_87",
+              "doc_type": "jd",
+              "leaked_token": "creating"
+            },
+            {
+              "doc_id": "green_test_sent_87",
+              "doc_type": "jd",
+              "leaked_token": "maintaining"
+            },
+            {
+              "doc_id": "green_test_sent_90",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "green_test_sent_93",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "green_test_sent_97",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_126",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "green_test_sent_126",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "green_test_sent_128",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "green_test_sent_130",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_144",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "green_test_sent_152",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "green_test_sent_155",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "green_test_sent_162",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "green_test_sent_181",
+              "doc_type": "jd",
+              "leaked_token": "implement"
+            },
+            {
+              "doc_id": "green_test_sent_192",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "green_test_sent_201",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_201",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "green_test_sent_204",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_219",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "green_test_sent_222",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_222",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "green_test_sent_223",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "green_test_sent_224",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "green_test_sent_232",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_245",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "green_test_sent_247",
+              "doc_type": "jd",
+              "leaked_token": "provide"
+            },
+            {
+              "doc_id": "green_test_sent_249",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "green_test_sent_251",
+              "doc_type": "jd",
+              "leaked_token": "validate"
+            },
+            {
+              "doc_id": "green_test_sent_260",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "green_test_sent_272",
+              "doc_type": "jd",
+              "leaked_token": "implement"
+            },
+            {
+              "doc_id": "green_test_sent_277",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_278",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "green_test_sent_279",
+              "doc_type": "jd",
+              "leaked_token": "maintaining"
+            },
+            {
+              "doc_id": "green_test_sent_279",
+              "doc_type": "jd",
+              "leaked_token": "taking"
+            },
+            {
+              "doc_id": "green_test_sent_282",
+              "doc_type": "jd",
+              "leaked_token": "driving"
+            },
+            {
+              "doc_id": "green_test_sent_286",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_287",
+              "doc_type": "jd",
+              "leaked_token": "delivering"
+            },
+            {
+              "doc_id": "green_test_sent_289",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "green_test_sent_292",
+              "doc_type": "jd",
+              "leaked_token": "delivering"
+            },
+            {
+              "doc_id": "green_test_sent_298",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_302",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "green_test_sent_306",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "green_test_sent_309",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "green_test_sent_312",
+              "doc_type": "jd",
+              "leaked_token": "software"
+            },
+            {
+              "doc_id": "green_test_sent_315",
+              "doc_type": "jd",
+              "leaked_token": "attention"
+            },
+            {
+              "doc_id": "green_test_sent_322",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "green_test_sent_332",
+              "doc_type": "jd",
+              "leaked_token": "attention"
+            }
+          ]
+        },
+        "timing_ms": {
+          "mean_ms": 50.81,
+          "median_ms": 45.68,
+          "p95_ms": 84.68,
+          "min_ms": 35.94,
+          "max_ms": 163.75,
+          "total_s": 17.02
+        }
+      }
+    },
+    "Project Manual Gold (All)": {
+      "A: Dict + Regex Only": {
+        "num_documents": 13,
+        "total_gold_skills": 324,
+        "total_predicted_skills": 335,
+        "exact": {
+          "micro": {
+            "precision": 0.603,
+            "recall": 0.6235,
+            "f1": 0.6131,
+            "tp": 202,
+            "fp": 133,
+            "fn": 122
+          },
+          "macro": {
+            "precision": 0.6142,
+            "recall": 0.585,
+            "f1": 0.56
+          }
+        },
+        "alias": {
+          "micro": {
+            "precision": 0.6316,
+            "recall": 0.6296,
+            "f1": 0.6306,
+            "tp": 204,
+            "fp": 119,
+            "fn": 120
+          },
+          "macro": {
+            "precision": 0.6411,
+            "recall": 0.5895,
+            "f1": 0.5767
+          }
+        },
+        "semantic": {
+          "micro": {
+            "precision": 0.644,
+            "recall": 0.642,
+            "f1": 0.643,
+            "tp": 208,
+            "fp": 115,
+            "fn": 116
+          },
+          "macro": {
+            "precision": 0.6502,
+            "recall": 0.5979,
+            "f1": 0.5854
+          }
+        },
+        "noise_leakage": {
+          "strict_noise_fp_count": 3,
+          "total_semantic_fp_count": 115,
+          "strict_noise_leakage_pct": 0.9,
+          "overall_false_discovery_pct": 34.33,
+          "noise_examples": [
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "implementation"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "typefull"
+            },
+            {
+              "doc_id": "jd_32_telus_digital",
+              "doc_type": "jd",
+              "leaked_token": "telus"
+            }
+          ]
+        },
+        "timing_ms": {
+          "mean_ms": 21.99,
+          "median_ms": 21.17,
+          "p95_ms": 39.08,
+          "min_ms": 4.71,
+          "max_ms": 41.82,
+          "total_s": 0.29
+        }
+      },
+      "B: JobBERT Only": {
+        "num_documents": 13,
+        "total_gold_skills": 324,
+        "total_predicted_skills": 487,
+        "exact": {
+          "micro": {
+            "precision": 0.0164,
+            "recall": 0.0247,
+            "f1": 0.0197,
+            "tp": 8,
+            "fp": 479,
+            "fn": 316
+          },
+          "macro": {
+            "precision": 0.0124,
+            "recall": 0.0355,
+            "f1": 0.0179
+          }
+        },
+        "alias": {
+          "micro": {
+            "precision": 0.0185,
+            "recall": 0.0278,
+            "f1": 0.0222,
+            "tp": 9,
+            "fp": 478,
+            "fn": 315
+          },
+          "macro": {
+            "precision": 0.0133,
+            "recall": 0.038,
+            "f1": 0.0192
+          }
+        },
+        "semantic": {
+          "micro": {
+            "precision": 0.0472,
+            "recall": 0.071,
+            "f1": 0.0567,
+            "tp": 23,
+            "fp": 464,
+            "fn": 301
+          },
+          "macro": {
+            "precision": 0.0485,
+            "recall": 0.0921,
+            "f1": 0.0575
+          }
+        },
+        "noise_leakage": {
+          "strict_noise_fp_count": 85,
+          "total_semantic_fp_count": 464,
+          "strict_noise_leakage_pct": 17.45,
+          "overall_false_discovery_pct": 95.28,
+          "noise_examples": [
+            {
+              "doc_id": "resume_36_standard",
+              "doc_type": "resume",
+              "leaked_token": "collaborating"
+            },
+            {
+              "doc_id": "resume_36_standard",
+              "doc_type": "resume",
+              "leaked_token": "contributing"
+            },
+            {
+              "doc_id": "resume_36_standard",
+              "doc_type": "resume",
+              "leaked_token": "designing"
+            },
+            {
+              "doc_id": "resume_36_standard",
+              "doc_type": "resume",
+              "leaked_token": "learning"
+            },
+            {
+              "doc_id": "resume_36_standard",
+              "doc_type": "resume",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "resume_36_standard",
+              "doc_type": "resume",
+              "leaked_token": "teams"
+            },
+            {
+              "doc_id": "resume_26_jake_ryan",
+              "doc_type": "resume",
+              "leaked_token": "analyze"
+            },
+            {
+              "doc_id": "resume_26_jake_ryan",
+              "doc_type": "resume",
+              "leaked_token": "build"
+            },
+            {
+              "doc_id": "resume_26_jake_ryan",
+              "doc_type": "resume",
+              "leaked_token": "explore"
+            },
+            {
+              "doc_id": "resume_26_jake_ryan",
+              "doc_type": "resume",
+              "leaked_token": "maintain"
+            },
+            {
+              "doc_id": "resume_main_alex_capstone",
+              "doc_type": "resume",
+              "leaked_token": "engineer"
+            },
+            {
+              "doc_id": "resume_main_john_swe",
+              "doc_type": "resume",
+              "leaked_token": "500"
+            },
+            {
+              "doc_id": "resume_main_john_swe",
+              "doc_type": "resume",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "resume_main_john_swe",
+              "doc_type": "resume",
+              "leaked_token": "deliver"
+            },
+            {
+              "doc_id": "resume_main_john_swe",
+              "doc_type": "resume",
+              "leaked_token": "delivering"
+            },
+            {
+              "doc_id": "resume_main_john_swe",
+              "doc_type": "resume",
+              "leaked_token": "process"
+            },
+            {
+              "doc_id": "resume_verify_alex_fintech",
+              "doc_type": "resume",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "accelerate"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "analyze"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "attention"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "build"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "contribute"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "deliver"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "development"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "implement"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "integrate"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "learn"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "policies"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "proactive"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "provides"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "solution"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "take"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "validating"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "working"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "write"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "learning"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "maintain"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "take"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "teams"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "validating"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "working"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "deliver"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "designing"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "developing"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "drive"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "integrating"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "collaborate"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "deliver"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "developing"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "drive"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "provide"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "requirements"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "stack"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "technology"
+            },
+            {
+              "doc_id": "jd_38_ubs",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "jd_38_ubs",
+              "doc_type": "jd",
+              "leaked_token": "designing"
+            },
+            {
+              "doc_id": "jd_38_ubs",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "jd_38_ubs",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "jd_38_ubs",
+              "doc_type": "jd",
+              "leaked_token": "validating"
+            },
+            {
+              "doc_id": "jd_38_ubs",
+              "doc_type": "jd",
+              "leaked_token": "work"
+            },
+            {
+              "doc_id": "jd_33_lemon.io",
+              "doc_type": "jd",
+              "leaked_token": "deliver"
+            }
+          ]
+        },
+        "timing_ms": {
+          "mean_ms": 1015.38,
+          "median_ms": 966.27,
+          "p95_ms": 2250.36,
+          "min_ms": 19.6,
+          "max_ms": 3664.17,
+          "total_s": 13.2
+        }
+      },
+      "C: Complete Pipeline": {
+        "num_documents": 13,
+        "total_gold_skills": 324,
+        "total_predicted_skills": 522,
+        "exact": {
+          "micro": {
+            "precision": 0.3697,
+            "recall": 0.5957,
+            "f1": 0.4563,
+            "tp": 193,
+            "fp": 329,
+            "fn": 131
+          },
+          "macro": {
+            "precision": 0.3556,
+            "recall": 0.5427,
+            "f1": 0.4161
+          }
+        },
+        "alias": {
+          "micro": {
+            "precision": 0.3954,
+            "recall": 0.6358,
+            "f1": 0.4876,
+            "tp": 206,
+            "fp": 315,
+            "fn": 118
+          },
+          "macro": {
+            "precision": 0.3828,
+            "recall": 0.5951,
+            "f1": 0.449
+          }
+        },
+        "semantic": {
+          "micro": {
+            "precision": 0.4088,
+            "recall": 0.6574,
+            "f1": 0.5041,
+            "tp": 213,
+            "fp": 308,
+            "fn": 111
+          },
+          "macro": {
+            "precision": 0.396,
+            "recall": 0.6141,
+            "f1": 0.4642
+          }
+        },
+        "noise_leakage": {
+          "strict_noise_fp_count": 61,
+          "total_semantic_fp_count": 308,
+          "strict_noise_leakage_pct": 11.69,
+          "overall_false_discovery_pct": 59.0,
+          "noise_examples": [
+            {
+              "doc_id": "resume_36_standard",
+              "doc_type": "resume",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "resume_36_standard",
+              "doc_type": "resume",
+              "leaked_token": "teams"
+            },
+            {
+              "doc_id": "resume_26_jake_ryan",
+              "doc_type": "resume",
+              "leaked_token": "analyze"
+            },
+            {
+              "doc_id": "resume_26_jake_ryan",
+              "doc_type": "resume",
+              "leaked_token": "maintain"
+            },
+            {
+              "doc_id": "resume_main_john_swe",
+              "doc_type": "resume",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "resume_main_john_swe",
+              "doc_type": "resume",
+              "leaked_token": "delivering"
+            },
+            {
+              "doc_id": "resume_main_john_swe",
+              "doc_type": "resume",
+              "leaked_token": "process"
+            },
+            {
+              "doc_id": "resume_verify_alex_fintech",
+              "doc_type": "resume",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "accelerate"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "analyze"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "attention"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "contribute"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "development"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "implement"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "implementation"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "integrate"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "learn"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "policies"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "proactive"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "provides"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "solving"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "take"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "typefull"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "validating"
+            },
+            {
+              "doc_id": "jd_64_ubs",
+              "doc_type": "jd",
+              "leaked_token": "write"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "maintain"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "support"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "take"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "teams"
+            },
+            {
+              "doc_id": "jd_55_ubs",
+              "doc_type": "jd",
+              "leaked_token": "validating"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "create"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "drive"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "integrating"
+            },
+            {
+              "doc_id": "jd_44_ubs",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "collaborate"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "drive"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "ensure"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "manage"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "managing"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "provide"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "jd_41_citi",
+              "doc_type": "jd",
+              "leaked_token": "technology"
+            },
+            {
+              "doc_id": "jd_38_ubs",
+              "doc_type": "jd",
+              "leaked_token": "building"
+            },
+            {
+              "doc_id": "jd_38_ubs",
+              "doc_type": "jd",
+              "leaked_token": "develop"
+            },
+            {
+              "doc_id": "jd_38_ubs",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "jd_38_ubs",
+              "doc_type": "jd",
+              "leaked_token": "validating"
+            },
+            {
+              "doc_id": "jd_33_lemon.io",
+              "doc_type": "jd",
+              "leaked_token": "design"
+            },
+            {
+              "doc_id": "jd_32_telus_digital",
+              "doc_type": "jd",
+              "leaked_token": "analyze"
+            },
+            {
+              "doc_id": "jd_32_telus_digital",
+              "doc_type": "jd",
+              "leaked_token": "skills"
+            },
+            {
+              "doc_id": "jd_32_telus_digital",
+              "doc_type": "jd",
+              "leaked_token": "telus"
+            }
+          ]
+        },
+        "timing_ms": {
+          "mean_ms": 898.25,
+          "median_ms": 607.4,
+          "p95_ms": 2252.63,
+          "min_ms": 40.23,
+          "max_ms": 3546.9,
+          "total_s": 11.68
+        }
+      }
+    }
+  },
+  "resume_vs_jd": {
+    "Resumes Only": {
+      "num_documents": 5,
+      "total_gold_skills": 149,
+      "total_predicted_skills": 216,
+      "exact": {
+        "micro": {
+          "precision": 0.5324,
+          "recall": 0.7718,
+          "f1": 0.6301,
+          "tp": 115,
+          "fp": 101,
+          "fn": 34
+        },
+        "macro": {
+          "precision": 0.5332,
+          "recall": 0.7859,
+          "f1": 0.6289
+        }
+      },
+      "alias": {
+        "micro": {
+          "precision": 0.5674,
+          "recall": 0.8188,
+          "f1": 0.6703,
+          "tp": 122,
+          "fp": 93,
+          "fn": 27
+        },
+        "macro": {
+          "precision": 0.576,
+          "recall": 0.8432,
+          "f1": 0.6773
+        }
+      },
+      "semantic": {
+        "micro": {
+          "precision": 0.5721,
+          "recall": 0.8255,
+          "f1": 0.6758,
+          "tp": 123,
+          "fp": 92,
+          "fn": 26
+        },
+        "macro": {
+          "precision": 0.5795,
+          "recall": 0.8479,
+          "f1": 0.6813
+        }
+      },
+      "noise_leakage": {
+        "strict_noise_fp_count": 8,
+        "total_semantic_fp_count": 92,
+        "strict_noise_leakage_pct": 3.7,
+        "overall_false_discovery_pct": 42.59,
+        "noise_examples": [
+          {
+            "doc_id": "resume_36_standard",
+            "doc_type": "resume",
+            "leaked_token": "managing"
+          },
+          {
+            "doc_id": "resume_36_standard",
+            "doc_type": "resume",
+            "leaked_token": "teams"
+          },
+          {
+            "doc_id": "resume_26_jake_ryan",
+            "doc_type": "resume",
+            "leaked_token": "analyze"
+          },
+          {
+            "doc_id": "resume_26_jake_ryan",
+            "doc_type": "resume",
+            "leaked_token": "maintain"
+          },
+          {
+            "doc_id": "resume_main_john_swe",
+            "doc_type": "resume",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "resume_main_john_swe",
+            "doc_type": "resume",
+            "leaked_token": "delivering"
+          },
+          {
+            "doc_id": "resume_main_john_swe",
+            "doc_type": "resume",
+            "leaked_token": "process"
+          },
+          {
+            "doc_id": "resume_verify_alex_fintech",
+            "doc_type": "resume",
+            "leaked_token": "building"
+          }
+        ]
+      },
+      "timing_ms": {
+        "mean_ms": 649.5,
+        "median_ms": 745.03,
+        "p95_ms": 962.89,
+        "min_ms": 176.4,
+        "max_ms": 1015.59,
+        "total_s": 3.25
+      }
+    },
+    "JDs Only": {
+      "num_documents": 8,
+      "total_gold_skills": 175,
+      "total_predicted_skills": 306,
+      "exact": {
+        "micro": {
+          "precision": 0.2549,
+          "recall": 0.4457,
+          "f1": 0.3243,
+          "tp": 78,
+          "fp": 228,
+          "fn": 97
+        },
+        "macro": {
+          "precision": 0.2447,
+          "recall": 0.3906,
+          "f1": 0.2831
+        }
+      },
+      "alias": {
+        "micro": {
+          "precision": 0.2745,
+          "recall": 0.48,
+          "f1": 0.3493,
+          "tp": 84,
+          "fp": 222,
+          "fn": 91
+        },
+        "macro": {
+          "precision": 0.2621,
+          "recall": 0.4401,
+          "f1": 0.3063
+        }
+      },
+      "semantic": {
+        "micro": {
+          "precision": 0.2941,
+          "recall": 0.5143,
+          "f1": 0.3742,
+          "tp": 90,
+          "fp": 216,
+          "fn": 85
+        },
+        "macro": {
+          "precision": 0.2813,
+          "recall": 0.4679,
+          "f1": 0.3285
+        }
+      },
+      "noise_leakage": {
+        "strict_noise_fp_count": 53,
+        "total_semantic_fp_count": 216,
+        "strict_noise_leakage_pct": 17.32,
+        "overall_false_discovery_pct": 70.59,
+        "noise_examples": [
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "accelerate"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "analyze"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "attention"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "contribute"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "development"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "implement"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "implementation"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "integrate"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "learn"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "policies"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "proactive"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "provides"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "solving"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "take"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "typefull"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "validating"
+          },
+          {
+            "doc_id": "jd_64_ubs",
+            "doc_type": "jd",
+            "leaked_token": "write"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "maintain"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "support"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "take"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "teams"
+          },
+          {
+            "doc_id": "jd_55_ubs",
+            "doc_type": "jd",
+            "leaked_token": "validating"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "create"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "drive"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "integrating"
+          },
+          {
+            "doc_id": "jd_44_ubs",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "collaborate"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "drive"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "ensure"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "manage"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "managing"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "provide"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "jd_41_citi",
+            "doc_type": "jd",
+            "leaked_token": "technology"
+          },
+          {
+            "doc_id": "jd_38_ubs",
+            "doc_type": "jd",
+            "leaked_token": "building"
+          },
+          {
+            "doc_id": "jd_38_ubs",
+            "doc_type": "jd",
+            "leaked_token": "develop"
+          },
+          {
+            "doc_id": "jd_38_ubs",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "jd_38_ubs",
+            "doc_type": "jd",
+            "leaked_token": "validating"
+          },
+          {
+            "doc_id": "jd_33_lemon.io",
+            "doc_type": "jd",
+            "leaked_token": "design"
+          },
+          {
+            "doc_id": "jd_32_telus_digital",
+            "doc_type": "jd",
+            "leaked_token": "analyze"
+          },
+          {
+            "doc_id": "jd_32_telus_digital",
+            "doc_type": "jd",
+            "leaked_token": "skills"
+          },
+          {
+            "doc_id": "jd_32_telus_digital",
+            "doc_type": "jd",
+            "leaked_token": "telus"
+          }
+        ]
+      },
+      "timing_ms": {
+        "mean_ms": 1053.71,
+        "median_ms": 600.6,
+        "p95_ms": 2791.91,
+        "min_ms": 40.23,
+        "max_ms": 3546.9,
+        "total_s": 8.43
+      }
+    }
+  },
+  "core_vs_preferred": {
+    "on_gold_skills": {
+      "support": 175,
+      "core_positive_support": 129,
+      "preferred_support": 46,
+      "accuracy": 0.8114,
+      "precision_core": 0.838,
+      "recall_core": 0.9225,
+      "f1_core": 0.8782,
+      "macro_precision": 0.7675,
+      "macro_recall": 0.7112,
+      "macro_f1": 0.7303
+    },
+    "on_matched_extracted_skills": {
+      "support": 84,
+      "core_positive_support": 66,
+      "preferred_support": 18,
+      "accuracy": 0.8214,
+      "precision_core": 0.8806,
+      "recall_core": 0.8939,
+      "f1_core": 0.8872,
+      "macro_precision": 0.7344,
+      "macro_recall": 0.7247,
+      "macro_f1": 0.7293
+    },
+    "per_jd": [
+      {
+        "doc_id": "jd_64_ubs",
+        "source": "database.applications#64 (UBS - Junior Full-Stack Software Engineer)",
+        "gold_core_count": 18,
+        "gold_preferred_count": 13,
+        "intrinsic_accuracy": 0.9677,
+        "extracted_tp_classified": 14
+      },
+      {
+        "doc_id": "jd_55_ubs",
+        "source": "database.applications#55 (UBS - Cyber Incident Responder)",
+        "gold_core_count": 13,
+        "gold_preferred_count": 4,
+        "intrinsic_accuracy": 0.7647,
+        "extracted_tp_classified": 6
+      },
+      {
+        "doc_id": "jd_44_ubs",
+        "source": "database.applications#44 (UBS - Data Scientist)",
+        "gold_core_count": 19,
+        "gold_preferred_count": 5,
+        "intrinsic_accuracy": 0.8333,
+        "extracted_tp_classified": 8
+      },
+      {
+        "doc_id": "jd_43_citi",
+        "source": "database.applications#43 (Citi - AI Data Engineer)",
+        "gold_core_count": 20,
+        "gold_preferred_count": 13,
+        "intrinsic_accuracy": 0.6061,
+        "extracted_tp_classified": 19
+      },
+      {
+        "doc_id": "jd_41_citi",
+        "source": "database.applications#41 (Citi - Senior Engineering Manager, Securities Processing (Director))",
+        "gold_core_count": 37,
+        "gold_preferred_count": 5,
+        "intrinsic_accuracy": 0.881,
+        "extracted_tp_classified": 27
+      },
+      {
+        "doc_id": "jd_38_ubs",
+        "source": "database.applications#38 (UBS - Fixed Income Quant Developer)",
+        "gold_core_count": 12,
+        "gold_preferred_count": 4,
+        "intrinsic_accuracy": 0.75,
+        "extracted_tp_classified": 4
+      },
+      {
+        "doc_id": "jd_33_lemon.io",
+        "source": "database.applications#33 (Lemon.io - Senior React Full-stack Developer)",
+        "gold_core_count": 6,
+        "gold_preferred_count": 1,
+        "intrinsic_accuracy": 0.8571,
+        "extracted_tp_classified": 5
+      },
+      {
+        "doc_id": "jd_32_telus_digital",
+        "source": "database.applications#32 (TELUS Digital - Content Reviewer - United States)",
+        "gold_core_count": 4,
+        "gold_preferred_count": 1,
+        "intrinsic_accuracy": 0.8,
+        "extracted_tp_classified": 1
+      }
+    ]
+  },
+  "noise_leakage_top_tokens": {
+    "Project Manual Gold": [
+      [
+        "building",
+        5
+      ],
+      [
+        "skills",
+        5
+      ],
+      [
+        "ensure",
+        4
+      ],
+      [
+        "analyze",
+        3
+      ],
+      [
+        "design",
+        3
+      ],
+      [
+        "develop",
+        3
+      ],
+      [
+        "validating",
+        3
+      ],
+      [
+        "managing",
+        2
+      ],
+      [
+        "teams",
+        2
+      ],
+      [
+        "maintain",
+        2
+      ],
+      [
+        "support",
+        2
+      ],
+      [
+        "take",
+        2
+      ],
+      [
+        "drive",
+        2
+      ],
+      [
+        "delivering",
+        1
+      ],
+      [
+        "process",
+        1
+      ],
+      [
+        "accelerate",
+        1
+      ],
+      [
+        "attention",
+        1
+      ],
+      [
+        "contribute",
+        1
+      ],
+      [
+        "development",
+        1
+      ],
+      [
+        "implement",
+        1
+      ]
+    ],
+    "SkillSpan Test": [
+      [
+        "building",
+        7
+      ],
+      [
+        "solving",
+        5
+      ],
+      [
+        "create",
+        4
+      ],
+      [
+        "develop",
+        4
+      ],
+      [
+        "creating",
+        2
+      ],
+      [
+        "support",
+        2
+      ],
+      [
+        "design",
+        2
+      ],
+      [
+        "skills",
+        2
+      ],
+      [
+        "ensure",
+        1
+      ],
+      [
+        "software",
+        1
+      ],
+      [
+        "writing",
+        1
+      ],
+      [
+        "analyzing",
+        1
+      ],
+      [
+        "knowledge",
+        1
+      ],
+      [
+        "maintain",
+        1
+      ],
+      [
+        "contribute",
+        1
+      ],
+      [
+        "learn",
+        1
+      ],
+      [
+        "technologies",
+        1
+      ],
+      [
+        "implementation",
+        1
+      ],
+      [
+        "collaborate",
+        1
+      ],
+      [
+        "implement",
+        1
+      ]
+    ]
+  },
+  "ner_token_overflow_audit": {
+    "overflow_doc_count": 1,
+    "overflow_docs": [
+      {
+        "dataset": "Project Manual Gold",
+        "doc_id": "jd_43_citi",
+        "max_chunk_tokens": 545
+      }
+    ]
+  }
+}

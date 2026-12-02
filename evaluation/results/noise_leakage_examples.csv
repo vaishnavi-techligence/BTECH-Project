@@ -1,0 +1,227 @@
+dataset,variant,doc_id,doc_type,leaked_token
+Project Manual Gold,A: Dict + Regex Only,jd_64_ubs,jd,implementation
+Project Manual Gold,A: Dict + Regex Only,jd_64_ubs,jd,typefull
+Project Manual Gold,A: Dict + Regex Only,jd_32_telus_digital,jd,telus
+SkillSpan Test,A: Dict + Regex Only,skillspan_test_doc_13,jd,technologies
+SkillSpan Test,A: Dict + Regex Only,skillspan_test_doc_51,jd,job
+Project Manual Gold,B: JobBERT Only,resume_36_standard,resume,collaborating
+Project Manual Gold,B: JobBERT Only,resume_36_standard,resume,contributing
+Project Manual Gold,B: JobBERT Only,resume_36_standard,resume,designing
+Project Manual Gold,B: JobBERT Only,resume_36_standard,resume,learning
+Project Manual Gold,B: JobBERT Only,resume_36_standard,resume,managing
+Project Manual Gold,B: JobBERT Only,resume_36_standard,resume,teams
+Project Manual Gold,B: JobBERT Only,resume_26_jake_ryan,resume,analyze
+Project Manual Gold,B: JobBERT Only,resume_26_jake_ryan,resume,build
+Project Manual Gold,B: JobBERT Only,resume_26_jake_ryan,resume,explore
+Project Manual Gold,B: JobBERT Only,resume_26_jake_ryan,resume,maintain
+Project Manual Gold,B: JobBERT Only,resume_main_alex_capstone,resume,engineer
+Project Manual Gold,B: JobBERT Only,resume_main_john_swe,resume,500
+Project Manual Gold,B: JobBERT Only,resume_main_john_swe,resume,building
+Project Manual Gold,B: JobBERT Only,resume_main_john_swe,resume,deliver
+Project Manual Gold,B: JobBERT Only,resume_main_john_swe,resume,delivering
+Project Manual Gold,B: JobBERT Only,resume_main_john_swe,resume,process
+Project Manual Gold,B: JobBERT Only,resume_verify_alex_fintech,resume,building
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,accelerate
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,analyze
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,attention
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,build
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,building
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,contribute
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,deliver
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,design
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,develop
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,development
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,ensure
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,implement
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,integrate
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,learn
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,policies
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,proactive
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,provides
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,skills
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,solution
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,solving
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,support
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,take
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,validating
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,working
+Project Manual Gold,B: JobBERT Only,jd_64_ubs,jd,write
+Project Manual Gold,B: JobBERT Only,jd_55_ubs,jd,ensure
+Project Manual Gold,B: JobBERT Only,jd_55_ubs,jd,learning
+Project Manual Gold,B: JobBERT Only,jd_55_ubs,jd,maintain
+Project Manual Gold,B: JobBERT Only,jd_55_ubs,jd,support
+Project Manual Gold,B: JobBERT Only,jd_55_ubs,jd,take
+Project Manual Gold,B: JobBERT Only,jd_55_ubs,jd,teams
+Project Manual Gold,B: JobBERT Only,jd_55_ubs,jd,validating
+Project Manual Gold,B: JobBERT Only,jd_55_ubs,jd,working
+Project Manual Gold,B: JobBERT Only,jd_44_ubs,jd,create
+Project Manual Gold,B: JobBERT Only,jd_44_ubs,jd,deliver
+Project Manual Gold,B: JobBERT Only,jd_44_ubs,jd,design
+Project Manual Gold,B: JobBERT Only,jd_44_ubs,jd,designing
+Project Manual Gold,B: JobBERT Only,jd_44_ubs,jd,develop
+Project Manual Gold,B: JobBERT Only,jd_44_ubs,jd,developing
+Project Manual Gold,B: JobBERT Only,jd_44_ubs,jd,drive
+Project Manual Gold,B: JobBERT Only,jd_44_ubs,jd,ensure
+Project Manual Gold,B: JobBERT Only,jd_44_ubs,jd,integrating
+Project Manual Gold,B: JobBERT Only,jd_44_ubs,jd,skills
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,building
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,collaborate
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,deliver
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,developing
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,drive
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,ensure
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,manage
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,managing
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,provide
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,requirements
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,skills
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,stack
+Project Manual Gold,B: JobBERT Only,jd_41_citi,jd,technology
+Project Manual Gold,B: JobBERT Only,jd_38_ubs,jd,building
+Project Manual Gold,B: JobBERT Only,jd_38_ubs,jd,designing
+Project Manual Gold,B: JobBERT Only,jd_38_ubs,jd,develop
+Project Manual Gold,B: JobBERT Only,jd_38_ubs,jd,skills
+Project Manual Gold,B: JobBERT Only,jd_38_ubs,jd,validating
+Project Manual Gold,B: JobBERT Only,jd_38_ubs,jd,work
+Project Manual Gold,B: JobBERT Only,jd_33_lemon.io,jd,deliver
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_1,jd,build
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_1,jd,building
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_1,jd,clients
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_1,jd,create
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_1,jd,solving
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_1,jd,work
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_2,jd,building
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_2,jd,solving
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_2,jd,work
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_3,jd,-
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_3,jd,creating
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_3,jd,ensure
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_3,jd,support
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_4,jd,building
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_4,jd,deliver
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_4,jd,solving
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_4,jd,work
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_5,jd,solve
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_5,jd,work
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_5,jd,working
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_6,jd,provide
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_6,jd,solutions
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_8,jd,build
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_8,jd,create
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_8,jd,develop
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_8,jd,software
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_8,jd,work
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_8,jd,writing
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_9,jd,building
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_9,jd,deliver
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_9,jd,design
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_9,jd,work
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_10,jd,-
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_10,jd,analyzing
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_10,jd,building
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_10,jd,creating
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_10,jd,knowledge
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_10,jd,skills
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_10,jd,support
+SkillSpan Test,B: JobBERT Only,skillspan_test_doc_10,jd,team
+Project Manual Gold,C: Complete Pipeline,resume_36_standard,resume,managing
+Project Manual Gold,C: Complete Pipeline,resume_36_standard,resume,teams
+Project Manual Gold,C: Complete Pipeline,resume_26_jake_ryan,resume,analyze
+Project Manual Gold,C: Complete Pipeline,resume_26_jake_ryan,resume,maintain
+Project Manual Gold,C: Complete Pipeline,resume_main_john_swe,resume,building
+Project Manual Gold,C: Complete Pipeline,resume_main_john_swe,resume,delivering
+Project Manual Gold,C: Complete Pipeline,resume_main_john_swe,resume,process
+Project Manual Gold,C: Complete Pipeline,resume_verify_alex_fintech,resume,building
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,accelerate
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,analyze
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,attention
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,building
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,contribute
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,design
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,develop
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,development
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,ensure
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,implement
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,implementation
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,integrate
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,learn
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,policies
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,proactive
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,provides
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,skills
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,solving
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,support
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,take
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,typefull
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,validating
+Project Manual Gold,C: Complete Pipeline,jd_64_ubs,jd,write
+Project Manual Gold,C: Complete Pipeline,jd_55_ubs,jd,ensure
+Project Manual Gold,C: Complete Pipeline,jd_55_ubs,jd,maintain
+Project Manual Gold,C: Complete Pipeline,jd_55_ubs,jd,support
+Project Manual Gold,C: Complete Pipeline,jd_55_ubs,jd,take
+Project Manual Gold,C: Complete Pipeline,jd_55_ubs,jd,teams
+Project Manual Gold,C: Complete Pipeline,jd_55_ubs,jd,validating
+Project Manual Gold,C: Complete Pipeline,jd_44_ubs,jd,create
+Project Manual Gold,C: Complete Pipeline,jd_44_ubs,jd,design
+Project Manual Gold,C: Complete Pipeline,jd_44_ubs,jd,develop
+Project Manual Gold,C: Complete Pipeline,jd_44_ubs,jd,drive
+Project Manual Gold,C: Complete Pipeline,jd_44_ubs,jd,ensure
+Project Manual Gold,C: Complete Pipeline,jd_44_ubs,jd,integrating
+Project Manual Gold,C: Complete Pipeline,jd_44_ubs,jd,skills
+Project Manual Gold,C: Complete Pipeline,jd_41_citi,jd,building
+Project Manual Gold,C: Complete Pipeline,jd_41_citi,jd,collaborate
+Project Manual Gold,C: Complete Pipeline,jd_41_citi,jd,drive
+Project Manual Gold,C: Complete Pipeline,jd_41_citi,jd,ensure
+Project Manual Gold,C: Complete Pipeline,jd_41_citi,jd,manage
+Project Manual Gold,C: Complete Pipeline,jd_41_citi,jd,managing
+Project Manual Gold,C: Complete Pipeline,jd_41_citi,jd,provide
+Project Manual Gold,C: Complete Pipeline,jd_41_citi,jd,skills
+Project Manual Gold,C: Complete Pipeline,jd_41_citi,jd,technology
+Project Manual Gold,C: Complete Pipeline,jd_38_ubs,jd,building
+Project Manual Gold,C: Complete Pipeline,jd_38_ubs,jd,develop
+Project Manual Gold,C: Complete Pipeline,jd_38_ubs,jd,skills
+Project Manual Gold,C: Complete Pipeline,jd_38_ubs,jd,validating
+Project Manual Gold,C: Complete Pipeline,jd_33_lemon.io,jd,design
+Project Manual Gold,C: Complete Pipeline,jd_32_telus_digital,jd,analyze
+Project Manual Gold,C: Complete Pipeline,jd_32_telus_digital,jd,skills
+Project Manual Gold,C: Complete Pipeline,jd_32_telus_digital,jd,telus
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_1,jd,building
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_1,jd,create
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_1,jd,solving
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_2,jd,building
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_2,jd,solving
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_3,jd,creating
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_3,jd,ensure
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_3,jd,support
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_4,jd,building
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_4,jd,solving
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_8,jd,create
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_8,jd,develop
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_8,jd,software
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_8,jd,writing
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_9,jd,building
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_9,jd,design
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_10,jd,analyzing
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_10,jd,building
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_10,jd,creating
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_10,jd,knowledge
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_10,jd,skills
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_10,jd,support
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_11,jd,maintain
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_12,jd,create
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_12,jd,design
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_12,jd,skills
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_13,jd,contribute
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_13,jd,develop
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_13,jd,learn
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_13,jd,technologies
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_14,jd,building
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_14,jd,solving
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_15,jd,building
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_15,jd,create
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_15,jd,develop
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_15,jd,implementation
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_15,jd,solving
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_16,jd,collaborate
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_16,jd,develop
+SkillSpan Test,C: Complete Pipeline,skillspan_test_doc_16,jd,implement

@@ -1,0 +1,10 @@
+benchmark,variant,num_docs,gold_skills,pred_skills,exact_micro_p,exact_micro_r,exact_micro_f1,exact_macro_f1,alias_micro_p,alias_micro_r,alias_micro_f1,alias_macro_f1,semantic_micro_p,semantic_micro_r,semantic_micro_f1,semantic_macro_f1,strict_noise_leakage_pct,overall_fp_rate_pct,mean_ms,median_ms,p95_ms
+SkillSpan Test (Knowledge),A: Dict + Regex Only,65,927,679,0.3049,0.2233,0.2578,0.2108,0.3102,0.228,0.2628,0.2149,0.3471,0.2552,0.2941,0.2389,0.29,65.1,17.5,15.99,35.96
+Green Test (SKILL),A: Dict + Regex Only,335,642,161,0.2671,0.067,0.1071,0.2853,0.2671,0.067,0.1071,0.2853,0.323,0.081,0.1295,0.3003,0.0,67.7,1.14,1.0,2.24
+Project Manual Gold (All),A: Dict + Regex Only,13,324,335,0.603,0.6235,0.6131,0.56,0.6316,0.6296,0.6306,0.5767,0.644,0.642,0.643,0.5854,0.9,34.33,21.99,21.17,39.08
+SkillSpan Test (Knowledge),B: JobBERT Only,65,927,1882,0.008,0.0162,0.0107,0.0098,0.008,0.0163,0.0107,0.0099,0.0181,0.0369,0.0243,0.02,16.74,98.19,1447.16,1352.75,3060.58
+Green Test (SKILL),B: JobBERT Only,335,642,543,0.0866,0.0732,0.0793,0.3469,0.0866,0.0732,0.0793,0.3469,0.2615,0.2212,0.2397,0.42,17.68,73.85,62.55,56.87,98.6
+Project Manual Gold (All),B: JobBERT Only,13,324,487,0.0164,0.0247,0.0197,0.0179,0.0185,0.0278,0.0222,0.0192,0.0472,0.071,0.0567,0.0575,17.45,95.28,1015.38,966.27,2250.36
+SkillSpan Test (Knowledge),C: Complete Pipeline,65,927,1370,0.1482,0.219,0.1768,0.1483,0.1504,0.2237,0.1798,0.1518,0.1715,0.2552,0.2052,0.1713,12.63,82.85,2434.56,1109.8,2438.23
+Green Test (SKILL),C: Complete Pipeline,335,642,440,0.1909,0.1308,0.1553,0.3125,0.1909,0.1308,0.1553,0.3125,0.225,0.1542,0.183,0.3307,14.77,77.5,50.81,45.68,84.68
+Project Manual Gold (All),C: Complete Pipeline,13,324,522,0.3697,0.5957,0.4563,0.4161,0.3954,0.6358,0.4876,0.449,0.4088,0.6574,0.5041,0.4642,11.69,59.0,898.25,607.4,2252.63
